@@ -1,0 +1,33 @@
+{
+  "bundle_id": "BLD-6AA72CDD61",
+  "coverage": null,
+  "defects": [],
+  "defects_source": "no_failures",
+  "errors": 0,
+  "failed": 0,
+  "passed": 0,
+  "qc_execution": {
+    "auto_executed": 0,
+    "errored": 0,
+    "failed_assertion": 0,
+    "manual": 4,
+    "pass_rate_auto": null,
+    "passed": 0,
+    "stub": 0,
+    "total": 4
+  },
+  "qc_scenario_count": 4,
+  "returncode": 1,
+  "risk_summary": "all tests passed",
+  "skipped": 0,
+  "suite_id": "TST-BC86B76BF8",
+  "timed_out": false,
+  "total_tests": 0,
+  "unit_test_count": 8,
+  "unit_test_plan": {
+    "coverage_method": "id_reference",
+    "id_referenced_clauses": 0,
+    "source_files_targeted": 6,
+    "total_clauses": 2
+  }
+}
